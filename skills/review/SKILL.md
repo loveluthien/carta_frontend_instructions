@@ -3,7 +3,7 @@ name: review
 description: Review and validate CARTA frontend changes.
 ---
 
-- Loop a process of reviewing the CARTA frontend changes until no more issues are found.
+- Loop a process of reviewing the CARTA frontend changes until no more new issues are found.
 - Review should include the refactoring and performance improvement. 
 - If we are the branch author, fix the issues during the review loop.
 - Give the commit for each fixing (or refactoring) within the reviewing loop. 
